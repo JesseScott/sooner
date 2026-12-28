@@ -52,7 +52,9 @@
 133 Edmonds Station
 133 Holdom Station
 134 Brentwood Station
+134 Brentwood Station via Duthie Ave
 134 Lake City Station
+134 Lake City Station via Duthie Ave
 134 Special
 134 Sperling Station
 136 Brentwood Station
@@ -147,6 +149,7 @@
 19 Kingsway/To Metrotown Station
 19 Kingsway/To Stanley Park
 19 Pender/To Granville
+19 Pender/To Granville St
 191 Coquitlam Central Station
 191 Princeton
 2 Macdonald/To 16th Ave
@@ -172,6 +175,8 @@
 214 Phibbs Exchange
 215 Indian River
 215 Phibbs Exchange
+22 Knight/To Burrard Station
+22 Knight/To Burrard Station via Terminal Ave
 22 Knight/To Downtown
 22 Knight/To Downtown via Terminal Ave
 22 Knight/To Jacombs Rd
@@ -450,6 +455,7 @@
 561 Langley Centre
 562 Langley Centre
 562 Langley Centre via TWU
+562 To Trinity Western Univ
 562 Walnut Grove
 562 Walnut Grove via TWU
 563 Fernridge
@@ -503,9 +509,11 @@
 701 Coquitlam Central Station
 701 Haney Place
 701 Maple Ridge E via Samuel Robertson
+701 Maple Ridge E.
 701 Maple Ridge E.via Arch. Carney
 701 Maple Ridge East
 701 Mission City Station
+701 To 240 St & South. Samuel Robertson
 719 Fraser Way
 719 Meadowtown
 722 Bonson
@@ -521,10 +529,12 @@
 744 Haney Place
 744 Meadowtown
 745 Cottonwood
+745 Cottonwood via Port Haney Station
 745 Haney Place
 746 Albion
 746 Albion via Port Haney Station
 746 Haney Place
+746 Haney Place via Cottonwood
 746 Haney Place via Port Haney Station
 748 Haney Place
 748 Thornhill
