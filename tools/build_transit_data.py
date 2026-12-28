@@ -119,6 +119,13 @@ def build(zip_path, out_dir):
                     if f.get(key):
                         feed[key] = f[key]
                 break
+        if "calendar.txt" in zf.namelist() and not feed.get("feed_start_date"):
+            # Some TransLink zips ship without feed_info.txt; fall back to the
+            # service dates the calendar covers.
+            cal = list(rows(zf, "calendar.txt"))
+            if cal:
+                feed["feed_start_date"] = min(c["start_date"] for c in cal)
+                feed["feed_end_date"] = max(c["end_date"] for c in cal)
 
     stops.sort(key=lambda s: s[0])
     codes = [s[0] for s in stops]

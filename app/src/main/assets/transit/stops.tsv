@@ -49,6 +49,7 @@
 50085	11337	Yaletown-Roundhouse Station @ Bay 3	30055
 50091	91	Westbound W Pender St @ Carrall St	6614 6617 6624 6626 16717 6672 6673 6675 6834
 50093	93	Westbound W Pender St @ Abbott St	6614 6617 6624 6626 16717 6672 6673 6675 6834
+50094	11638	Westbound W Pender St @ Hamilton St	6614 6615 6617 6624 6626 16717 6672 6673 6675 6834
 50095	95	Westbound W Pender St @ Seymour St	6614 6615 6617 6620 6624 6626 16717 6672 6673 6675 6834 6836
 50096	96	Westbound W Pender St @ Granville St	16717 6672 6673 6675 6834 6836 6837
 50098	98	Southbound Burrard St @ Davie St	6612 6836
@@ -247,7 +248,7 @@
 50405	409	Burrard Station @ Bay 2	16717 6672 6673 6675
 50406	410	Eastbound W Pender St @ Thurlow St	6624 16717 6672 6673 6675
 50408	10553	Northbound Seymour St @ W Hastings St	6635 37807
-50410	414	Southbound Cambie St @ W Hastings St	6614 6624 6637
+50410	414	Southbound Cambie St @ W Hastings St	6637
 50411	415	Eastbound Nelson St @ Cambie St	6623 6831
 50412	11221	Southbound Cambie St @ W 7th Ave	6621 6623 6831
 50414	418	Southbound Cambie St @ W 12 Ave	6621 6831
@@ -546,7 +547,7 @@
 50846	853	Northbound Fraser St @ E 10 Ave	6618 6840
 50848	855	Westbound E Broadway @ Guelph St	6618 6619 6840 6841
 50849	856	Westbound E Broadway @ Prince Edward St	6618 6619 6840 6841
-50850	857	Westbound E Broadway @ Scotia St	6618 6619 6641 6840 6841
+50850	857	Westbound E Broadway @ Scotia St	6618 6619 6840 6841
 50852	859	Westbound W Hastings St @ Richards St	6613 6618 16718 6622 6835
 50853	860	Southbound Granville St @ W 41 Ave	6620 6633 6830
 50856	863	Southbound Granville St @ W 49 Ave	6620 6636 6830
@@ -562,6 +563,7 @@
 50873	880	Eastbound W Broadway @ Willow St	6619 6841
 50877	13168	Eastbound W Broadway @ Manitoba St	6619 6841
 50880	887	Eastbound E Broadway @ Kingsway	6641 6841
+50881	888	Westbound E Broadway @ Main St	6641 6841
 50883	890	Eastbound E Broadway @ St. Catherines St	6619 6841
 50884	891	Eastbound E Broadway @ Glen Dr	6619 6841
 50885	892	Eastbound E Broadway @ Clark Dr	6619 6841
@@ -594,7 +596,9 @@
 50917	925	Westbound E Broadway @ Glen Dr	6619 6841
 50918	926	Westbound E Broadway @ Windsor St	6619 6841
 50919	927	Westbound E Broadway @ Prince Albert St	6619 6841
+50920	928	Westbound W Broadway @ Ontario St	6619 6841
 50921	929	Westbound W Broadway @ Columbia St	6619 6841
+50924	932	Westbound W Broadway @ Ash St	6619
 50925	933	Westbound W Broadway @ Heather St	6619 6841
 50926	934	Westbound W Broadway @ Willow St	6641
 50927	935	W 10 Ave @ Fir St	6619
@@ -734,6 +738,7 @@
 51106	1115	Southbound West Blvd @ W 39 Ave	6622
 51107	1116	Southbound West Blvd @ W 41 Ave	6622
 51108	1117	Southbound West Blvd @ W 43 Ave	6622
+51109	1118	Southbound West Blvd @ W 45 Ave	6622
 51111	1120	Southbound Arbutus St @ W 49 Ave	6622
 51112	1121	Eastbound W 51 Ave @ Arbutus St	6622
 51113	1122	Southbound West Blvd @ W 53 Ave	6622
@@ -1175,6 +1180,7 @@
 51659	1671	Westbound Maquinna Dr @ Stikine Place	6628
 51660	1672	Westbound Rosemont Dr @ Butler St	6628
 51661	1673	Westbound Rosemont Dr @ 3200 Block	6628
+51662	1674	Westbound Rosemont Dr @ Kerr St	6628
 51663	1675	Northbound Kerr St @ E 58 Ave	6628
 51665	1678	Northbound Kerr St @ E 51 Ave	6628
 51666	1679	Northbound Kerr St @ E 49 Ave	6628
@@ -1392,7 +1398,7 @@
 51975	1992	Eastbound E 49 Ave @ Fraser St	6636
 51977	1994	Eastbound E 49 Ave @ Windsor St	6636
 51978	1995	Eastbound E 49 Ave @ Sherbrooke St	6636
-51979	1996	Eastbound E 49 Ave @ Knight St	6636 6730
+51979	1996	Eastbound E 49 Ave @ Knight St	6636
 51981	1998	Eastbound E 49 Ave @ Argyle St	6636
 51983	2000	Eastbound E 49 Ave @ Victoria Dr	6636 6730
 51985	2002	Eastbound E 49 Ave @ Nanaimo St	6636
@@ -1673,6 +1679,7 @@
 52400	2424	Eastbound Kingsway @ Waltham Ave	32799 6834
 52401	2425	Eastbound Kingsway @ Gilley Ave	32799 6834
 52402	2426	Eastbound Kingsway @ Arcola St	32799 6834
+52403	2427	Eastbound Kingsway @ Southoaks Cres	32799 6834
 52404	2428	Eastbound Kingsway @ Salisbury Ave	32799 6834
 52405	2429	Eastbound Kingsway @ Hall Ave	32799 33292
 52406	2430	Westbound Edmonds St @ Kingsway	6643 6645 32799 33292
@@ -3734,6 +3741,7 @@
 54984	5036	Eastbound 96 Ave @ 130A St	6701 6710
 54985	5037	Eastbound 96 Ave @ 132 St	6701 6710
 54986	5038	Eastbound 96 Ave @ 134 St	6701 6710
+54987	5039	Southbound King George Blvd @ 96 Ave	6705 6720 37808
 54988	5040	Northbound King George Blvd @ 96 Ave	6701 6705 6709 6710 6720 37808
 54989	5041	Northbound King George Blvd @ Fraser Hwy	6701 6705 6709 6710 6714 6721 6738
 54990	5042	King George Station @ Bay 2	6714 6720 6721
@@ -3924,6 +3932,7 @@
 55208	5260	Southbound Scott Rd @ 76A Ave	6703
 55209	5261	Southbound Scott Rd @ 75A Ave	6703 46604
 55210	5262	Surrey Central Station @ Bay 2	6737 6739 6834
+55211	13203	Surrey Central Station @ Bay 5A	17707
 55214	5266	Eastbound 104 Ave @ Whalley Blvd	6704 6737 37808
 55215	5267	Eastbound 104 Ave @ 139 St	6704
 55216	5268	Eastbound 104 Ave @ 140 St	6704 6737 37808
@@ -3987,6 +3996,7 @@
 55294	5347	Eastbound 51B Ave @ 206 St	34044
 55295	5348	Eastbound 51B Ave @ 207 St	34044
 55296	5349	Northbound 208 St @ 51B Ave	34044
+55297	5350	Westbound 56 Ave @ Langley Bypass	23384 53893 6816
 55298	5351	Westbound 56 Ave @ Logan Ave	23384 53893
 55299	5352	Langley Centre @ Bay 1	31820 23384 53893 6814
 55300	5353	Eastbound 56 Ave @ 206 St	23384 53893
@@ -4347,6 +4357,8 @@
 55703	5758	Northbound 140 St @ 92 Ave	6708 6709
 55704	5759	Northbound 140 St @ 93A Ave	6708 6709
 55705	5760	Northbound 140 St @ 94A Ave	6708 6709
+55706	5761	Northbound 140 St @ 96 Ave	6708 6714 6721 6738 23384
+55707	5762	Northbound 140 St @ Fraser Hwy	6708
 55710	5765	Westbound 102 Ave @ 140 St	6708
 55711	5766	Westbound 102 Ave @ 139 St	6708
 55712	5767	Westbound 102 Ave @ 137A St	6708
@@ -4358,6 +4370,7 @@
 55718	5773	Southbound 140 St @ 100A Ave	6708
 55719	5774	Southbound 140 St @ 100 Ave	6708
 55720	5775	Southbound 140 St @ Green Timbers Way	6708
+55721	5776	Southbound 140 St @ Fraser Hwy	6708
 55722	5777	Southbound 140 St @ 96 Ave	6708 6709
 55723	5778	Southbound 140 St @ 94A Ave	6708 6709
 55724	5779	Southbound 140 St @ 92 Ave	6708 6709
@@ -4927,6 +4940,7 @@
 56414	6475	Westbound 64 Ave @ 200 St	11692 6721 18705 6816
 56415	6476	Westbound 64 Ave @ 198 St	11692 6721 18705 6816
 56418	6479	Westbound Fraser Hwy @ 148 St	6714 6721 6738 23384
+56420	6481	Westbound Fraser Hwy @ Whalley Blvd	6714 6721 6738
 56421	6482	Steveston Exchange @ Bay 2	6722 6723 6828
 56422	6483	Northbound No. 1 Rd @ Chatham St	6722 6723 6828
 56423	6484	Northbound No. 1 Rd @ Richmond St	6722 6723 6828
@@ -5601,7 +5615,6 @@
 57221	7292	Southbound 204 St @ 96 Ave	6739 6814
 57222	7293	Southbound 204 St @ 93B Ave	6739 6814
 57223	7294	Southbound 204 St @ 91B Ave	6739 6814
-57224	7295	Southbound 204 St @ 90A Ave	6739 6814
 57225	7296	Northbound 204 St @ 88 Ave	6739 6814
 57226	7297	Northbound 204 St @ 90 Cres	6739 6814
 57227	7298	Northbound 204 St @ 91A Ave	6739 6814
@@ -5610,7 +5623,6 @@
 57230	7301	Eastbound 96 Ave @ 205 St	6739 6814
 57231	7302	Eastbound 96 Ave @ 208 St	6739 6814
 57232	7303	Southbound 210 St @ 95A Ave	6739 6814
-57233	7304	Southbound 210 St @ 93A Ave	6739 6814
 57234	7305	Southbound 212 St @ 92 Ave	6739 6814
 57235	7306	Southbound 212 St @ 91B Ave	6739 6814
 57236	7307	Westbound Walnut Grove Dr @ 212 St	6739 6814
@@ -5639,8 +5651,6 @@
 57264	7335	Southbound 213 St @ 92B Ave	6739
 57265	7336	Southbound 216 St @ 88 Ave	6739
 57266	7337	Southbound 216 St @ 8600 Block	6739
-57267	7338	Westbound 86A Cres @ Telegraph Trail	6739
-57268	7339	Westbound 86A Cres @ 215 St	6739
 57269	7340	Northbound 212 St @ 86A Cres	6739
 57270	7342	Eastbound 92 Ave @ 212 St	6739
 57271	7343	Northbound 213 St @ 92 Ave	6739
@@ -5656,6 +5666,7 @@
 57282	7355	Southbound 221A St @ Langley Memorial Hospital	34044
 57283	7356	Eastbound 50 Ave @ 221A St	34044
 57284	7357	Southbound 222 St @ Fraser Hwy	34044
+57292	13209	Eastbound 56 Ave @ 240 St	53893
 57304	7377	Eastbound Fraser Hwy @ 264 St	23384
 57305	7378	Eastbound Fraser Hwy @ 268 St	23384
 57306	7379	Eastbound Fraser Hwy @ 270 St	23384
@@ -5672,6 +5683,7 @@
 57317	7390	Westbound 29 Ave @ 270A St	23384
 57318	7391	Westbound 29 Ave @ 268A St	23384
 57319	7392	Westbound 29 Ave @ 264A St	23384
+57330	13213	Westbound 56 Ave @ 248 St	53893
 57339	7412	Westbound 50 Ave @ 221A St	34044
 57340	7413	Northbound 221A St @ Langley Memorial Hospital	34044
 57341	7414	Westbound 52 Ave @ 219 St	34044
@@ -6324,6 +6336,7 @@
 58180	8375	Southbound Cariboo Rd @ Avalon Ave	6643
 58181	8615	Southbound Brooke Rd @ River Rd	6701
 58183	8621	Eastbound SE Marine Dr @ 2600 Block	6642
+58186	12245	Eastbound Foster Ave @ Aspen St	6665
 58189	12244	Westbound Foster Ave @ Aspen St	6665
 58191	3150	Northbound North Rd @ Gatineau Place	6646 6660 6664 30043 6841
 58192	9027	Southbound 116 St @ 88 Ave	6702 6718
@@ -6369,7 +6382,6 @@
 58264	9081	Eastbound Broadway @ Ellerslie Ave	6652 6657
 58265	12832	Southbound Cambie St @ W Georgia St	6682 6683 6685 6686
 58268	12672	Eastbound W 41 Ave @ Oak St	6633
-58269	11087	Westbound W Broadway @ Ash St	6619
 58270	9082	Eastbound Como Lake Ave @ Baker Dr	6659 6661
 58271	8832	Northbound Mariner Way @ Austin Ave	6660
 58272	8360	Northbound Mariner Way @ 500 Block	6660
@@ -7398,6 +7410,7 @@
 59912	10568	Westbound Mary Hill Bypass @ Kingsway Ave	7224
 59913	10569	Eastbound Mary Hill Bypass @ Kingsway Ave	7224
 59918	10467	Eastbound Pacific Blvd @ Marinaside Cres	30055
+59924	10466	Southbound Quebec St @ Keefer St	30055
 59925	10480	Northbound Quebec St @ Terminal Ave	30055
 59926	10478	Eastbound National Ave @ Quebec St	30055
 59927	10482	Northbound Quebec St @ National Ave	30055
@@ -7408,6 +7421,7 @@
 59935	12182	Lincoln Station @ Bay 2	6667 30046 30049 22638 6841
 59940	10433	Westbound Stadium Rd @ West Mall	33538
 59941	10451	Southbound West Mall @ Hawthorn Lane	33538
+59942	10450	Westbound Thunderbird Blvd @ Larkin Dr	33538
 59946	10456	Southbound Wesbrook Mall @ Iona Dr	33538
 59950	10443	Southbound King George Blvd @ 32 Ave	6705 6715 6717 6720 6754
 59951	10583	Westbound Ioco Rd @ Walton Way	30044
@@ -7735,9 +7749,8 @@
 60535	12764	Eastbound W Broadway @ Ash St	6619 6641 6841
 60537	12766	Capstan Station @ Bay 2	6724 6727 6830
 60542	12777	Westbound Hastings St @ MacDonald Ave	6651 6667 6838
-60547	12787	Southbound West Blvd @ W 46th Ave	6622
 60551	12843	Northbound Fraser St @ E 56 Ave	6618 6840
-60552	12791	Westbound W Broadway @ Hemlock St	6619 6841
+60552	12791	Westbound W Broadway @ Birch St	6619 6841
 60553	12819	Eastbound W 6th Ave @ Alder St	6638
 60554	12818	Eastbound E 2nd Ave @ Lorne St	6638
 60558	13135	Westbound W 41 Ave @ Blenheim St	6612 6633 6836
@@ -7753,7 +7766,6 @@
 60574	12815	Westbound W 4th Ave @ Yew St	6614 6617 16718 6635 6638
 60575	12816	Southbound Alma St @ W 10 Ave	6617
 60577	12823	Westbound W Georgia St @ Richards St	6687 6690 6691
-60579	12822	Westbound E Broadway @ Ontario St	6641
 60580	12838	Westbound Broadway @ Camrose Dr	6652
 60585	12839	Eastbound Broadway @ Camrose Dr	6652
 60586	12826	Westbound Hastings St @ Willingdon Ave-	6651 6776 7322 6838 38311
@@ -8285,7 +8297,7 @@
 61334	11243	Richmond-Brighouse Station @ Bay 4	6724 6726 6728
 61335	11384	Anderson Rd @ Buswell St	6728
 61336	11261	Eastbound Larson Rd @ Fir St	6762
-61337	11251	Marine Drive Station @ Bay 1	6613 6620 6621 6623 45596 6840 6831 6835
+61337	11251	Marine Drive Station @ Bay 1	6613 6620 6621 6623 6642 6840 6831 6835
 61338	11252	Marine Drive Station @ Bay 2	6613 6620 6621 6623 45596 6642 6840 6831 6835
 61339	13078	Southbound Granville St @ Balfour Ave	6620 6830
 61341	11379	Westbound Elmbridge Way @ Minoru Blvd	13684
@@ -8371,13 +8383,13 @@
 61501	5332	Eastbound 64 Ave @ Fraser Hwy	11692 6721
 61503	12134	Eastbound E 41 Ave @ Fraser St	37810
 61504	12087	Westbound Agnes St @ Elliot St	46099 6796
+61507	13204	Eastbound E 49th Ave @ Knight St	6730
 61510	11639	Northbound Capilano Rd @ Curling Rd	6685 6686
 61515	11912	Eastbound United Blvd @ King Edward St	6666 7224
 61516	5035	Eastbound 96 Ave @ Prince Charles Blvd	6701 6710
 61517	13004	Westbound W 12 Ave @ Granville St	6622
 61518	11529	Westbound E Pender St @ Main St	6614 6617 6624 6626 16717 6834
 61519	11535	Northbound Seymour St @ Dunsmuir St	6614 6617 6620 16718 6622 6623 6625 6637 6840 6841 6830 6831 6833 6834 6835 6837 6838
-61520	11554	Westbound W Pender St @ Hamilton St	6614 6615 6617 6624 6626 16717 6672 6673 6675 6834
 61521	11540	Westbound Westminster Hwy @ Garden City Rd	6698
 61522	11542	Southbound Howe St @ Davie St	6614 6617 6620 16718 6622 6637 6841 6830 6833
 61526	11544	Northbound No. 3 Rd @ Jones Rd	6723 6724
@@ -8476,7 +8488,6 @@
 61674	11737	Westbound 24 Ave @ Croydon Dr	6717 31819 18705
 61675	11845	Westbound E Royal Ave @ McBride Blvd	46099
 61676	11846	Eastbound E Royal Ave @ McBride Blvd	46099
-61677	11764	Surrey Central Station @ Bay 5A	17707
 61678	11765	New Westminster Station @ Unloading Only	6649
 61679	11782	Eastbound 10 Ave @ 54A St	6843
 61680	11770	Northbound 80 St @ Churchill St	6822
@@ -8559,6 +8570,8 @@
 61823	11895	Westbound River Rd @ Centre St	6748
 61825	12050	Northbound Clarendon St @ E 33 Ave	6631
 61826	12048	Southbound Clarendon St @ E 33 Ave	6631
+61832	12008	Southbound East Mall @ Eagles Dr	33538
+61833	12013	Northbound East Mall @ Eagles Dr	33538
 61837	11969	Southbound Noons Creek Dr @ David Ave	30047
 61838	11967	Northbound Noons Creek Dr @ David Ave	30047
 61844	11965	Northbound Coast Meridian Rd @ Apel Dr	22638
@@ -8607,6 +8620,7 @@
 61892	11940	Moody Centre Station @ Bay 5	6667
 61893	12012	Westbound Ross Dr @ Birney Ave	33538
 61894	12009	Eastbound Ross Dr @ Birney Ave	33538
+61895	12007	Eastbound Thunderbird Blvd @ Eagles Dr	33538
 61897	12015	Westbound River Rd @ 6100 Block	13684
 61898	11955	Northbound Shaughnessy St @ Central Ave	6666 22638
 61900	11948	Eastbound Agronomy Rd @ West Mall	33538
@@ -8680,11 +8694,13 @@
 62008	13125	Westbound Kingsway @ Aberdeen St	6624 6629 6834
 62009	13124	Eastbound Kingsway @ Aberdeen St	6624 6834
 62011	13051	Northbound Douglas Rd @ Still Creek Ave	33292
+62012	13052	Eastbound Fraser Hwy @ 140 St	6714 6721 6738 23384
 62014	13055	Eastbound Fraser Hwy @ 176 St	6738
 62015	13054	Southbound 6th St @ Princess St	6645 6834
 62016	13068	Southbound Douglas Rd @ Regent St	33292
 62017	13069	Westbound Hastings St @ Gilmore Ave	6776 7322 6838 38311 37807
 62018	13056	Westbound Fraser Hwy @ 64 Ave	6738 23384
+62019	13210	Westbound 56 Ave @ 240 St	53893
 62020	13154	Eastbound Pacific St @ Hornby St	30055
 62021	13058	Westbound Fraser Hwy @ 68 Ave	31820 6738
 62024	13064	Eastbound Robson St @ Bute St	6615
@@ -8707,11 +8723,11 @@
 62070	13095	Eastbound Robson Dr @ Kenney St	30049
 62071	13100	Eastbound Knox Way @ Burdette St	6727
 62079	13101	Keith Rd @ Horseshoe Bay Ferry Terminal	6687 6779
-62096	13102	Eastbound Keefer St @ Quebec St	30055
 62109	13108	Westbound Westminster Hwy @ McMillan Way	6728 9745
 62111	13153	Southbound 208 St @ 74B Ave	12940
 62112	13156	Northbound 208 St @ 74B Ave	12940
 62113	13109	Northbound Gilbert Rd @ Westminster Hwy	6727
+62114	13208	Northbound Matheson Cres @ Naples Way	39304
 62123	13163	Westbound Marine Drive @ 5400 Block	6642 6806
 62124	13164	Eastbound Marine Dr @ 5400 Block	6642 6806
 62127	13120	Westbound Moncton St @ Easthope Ave	6723 6828
@@ -8730,7 +8746,10 @@
 62145	13179	Westbound Gloucester Way @ 272 St	53893
 62146	13181	Westbound Gloucester Way @ 268 St	53893
 62147	13155	Westbound Gloucester Way @ 56 Ave	53893
+62148	13212	Eastbound 56 Ave @ 248 St	53893
 62149	13180	Westbound Gloucester Way @ 26900 Blk	53893
+62150	13206	Southbound 204 St @ 90A Ave	6739 6814
+62151	13205	Southbound 210 St @ 93B Ave	6739 6814
 62152	13143	Eastbound Derwent Way @ Derwent Place	6644
 62155	13197	Northbound Renfrew St @ E Broadway	6622
 62156	13166	Eastbound W 41st Ave @ Angus Dr	6633
@@ -8744,5 +8763,6 @@
 62169	13188	Westbound Kingsway @ Smith Ave	6624 6834
 62170	13199	Eastbound 88 Ave @ 212 St	6739 6814
 62179	13195	Westbound 56 Ave @ 208 St	23384 53893
-62183	13202	Westbound W Broadway @ Quebec St	6619 6841
 62184	13198	Southbound Willingdon Ave @ Sanderson Way	6651 38311
+62187	13201	Southbound Richards St @ W Hastings St	6614 6624
+62191	13207	Westbound Sanderson Way @ Matthissi Place	6627
